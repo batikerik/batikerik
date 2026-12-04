@@ -2,7 +2,13 @@
 
 I'm Batyr, AI/ML student at QAIRU.
 
-I build web apps with AI in them. Right now I'm working on health monitoring and food analysis. Previously AI design @ SYNK.
+I build web apps with AI in them. Previously AI design @ SYNK.
+
+**Current focus:** AI apps for health monitoring and food analysis, and learning how to make LLMs reliable in production.
+
+**Stack:** Python, TypeScript, React, Next.js, Claude API, Vercel, Cloudflare, Summer Engine, Roblox (Luau).
+
+**Fun fact:** Outside of code I'm into running, and my pushup alarm app is my daily excuse to move.
 
 This profile is where I post projects, experiments, and things I'm currently working on. Everything here is built from scratch.
 
@@ -28,3 +34,8 @@ This profile is where I post projects, experiments, and things I'm currently wor
 - **Inkwell Hollow**: AI village where 17 characters live and talk, powered by Claude.
 - **Daily Deck**: browser flashcards with localStorage. [Live](https://daily-deck-brown.vercel.app)
 - **GeoQuiz**: geography quiz covering maps, capitals, and flags. [Live](https://geo-quiz-world.vercel.app)
+
+## Contact
+
+- Email: [zb08463@gmail.com](mailto:zb08463@gmail.com)
+- Telegram: [@btrnscr](https://t.me/btrnscr)
